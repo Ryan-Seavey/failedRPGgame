@@ -1,0 +1,4 @@
+gameinfo:
+  name: "My Final College RPG"
+  firstMap: "MotherBase.yaml"
+  player: ""

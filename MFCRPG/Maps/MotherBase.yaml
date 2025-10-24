@@ -1,0 +1,5 @@
+map:
+  name: "Mother Base MGSV"
+  background: "mb.jpg"
+  BGM: "INVISIBLE.wav"
+  player_spawn: {x: 50, y: 50}

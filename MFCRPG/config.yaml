@@ -1,0 +1,15 @@
+controls:
+  MoveUp:
+    - W
+    - Up
+  MoveDown:
+    - S
+    - Down
+  MoveRight:
+    - D
+    - Right
+  MoveLeft:
+    - A
+    - Left
+  Pause:
+    - Escape

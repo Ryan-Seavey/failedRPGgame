@@ -1,0 +1,4 @@
+actor:
+  name: "Venom Snake"
+  sprite: vs.webp
+  isPlayer: true
